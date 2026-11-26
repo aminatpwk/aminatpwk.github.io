@@ -2,17 +2,19 @@
 layout: about
 title: about
 permalink: /
-subtitle: Affiliated Researcher at <a href='https://cispa.de/'>CISPA</a> · Computer Engineer · Tirana, Albania
+subtitle: Affiliated Researcher · Computer Engineer · Tirana, Albania
 
 profile:
   align: right
-  image: 913a8cf0-b24b-4ccb-ac46-50750e4b6305.jpg
+  image: prof_pic.jpg
   image_circular: true
-  more_info: >
-    <p><a href="mailto:aminasokoli@outlook.com">aminasokoli0602@outlook.com</a></p>
-    <p>CISPA Helmholtz Center for Information Security</p>
+  more_info: |
+    <div style="text-align: center;">
+    <p style="display: block; font-size: 2em;"><a href="/assets/pdf/CV.pdf" style="text-decoration: underline;">CV</a></p>
+    <p style="display: block;"><a href="https://youtu.be/9PZGRJrLerI?list=RDiMxOluEwfVw">Ci Sara :)</a></p>
+    </div>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
@@ -22,10 +24,13 @@ latest_posts:
   enabled: false
 ---
 
-I am a **Computer Engineer** and **Affiliated Researcher** at [CISPA Helmholtz Center for Information Security](https://cispa.de/), where I study performance bottlenecks in large-scale Agent-Based Simulations and hardware-software co-design for high-performance computing environments. ([read more](/projects/agent-based-simulations/))
+I am a **Computer Engineer** and **Affiliated Researcher** at [CISPA Helmholtz Center for Information Security](https://cispa.de/).
+I hold a B.Sc. in Computer Engineering from the [Polytechnic University of Tirana](https://upt.edu.al/) (2025).
 
-In parallel, I work as a **Software Engineer** at [3i Solutions Albania](https://3i-solutions.net/), working with microservices and distributed systems.
+## Research Interests
 
-I hold a B.Sc. in Computer Engineering from the [Polytechnic University of Tirana](https://upt.edu.al/) (2025). My research interests lie in high-performance computer architecture, with a focus on memory systems, hardware-software co-design for data-intensive workloads, graph processing, and prefetching in irregular workloads.
+My research is in computer architecture, with a focus on high-performance designs, and I am broadly interested in **memory systems**, **data-movement bottlenecks**, and **hardware security**. I am drawn to problems that span two levels of a system at once: the individual components, and the larger architecture that connects them. At both levels, my aim is to work on questions with real impact and to help build fundamentally better architectures. Computing still faces hard problems whose solutions demand far more performance than today's systems can deliver, and better architectures ultimately translate into a better quality of life.
 
-See my [publications](/publications/) and [CV](/assets/pdf/CV.pdf) for more details.
+More recently, my work has turned to the performance and scalability of large-scale simulations and I study where such workloads break down and develop algorithm-architecture co-designs that let them run faster and scale to large extents.
+
+See my [research](/publications/) for more details.
